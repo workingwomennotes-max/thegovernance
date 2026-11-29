@@ -1,0 +1,632 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Türkiye'nin Yeni Siber Güvenlik Düzeni: Kurumunuz Hazır mı? | The Governance Sayı 17</title>
+<meta name="description" content="Siber Dayanıklılık ve Denetim Yönetmeliği taslakları madde madde: 12 saatlik bildirim, yıllık sızma testi, 2 yıl log, kritik altyapıda yurt içi barındırma. KVKK'nın aynı gün yayımladığı 11 ihlal bildirimi ve yönetici kontrol listesi.">
+<link rel="canonical" href="https://www.thegovernance.com.tr/sayi-17.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="The Governance">
+<meta property="og:title" content="Türkiye'nin Yeni Siber Güvenlik Düzeni: Kurumunuz Hazır mı?">
+<meta property="og:description" content="Sayı 17: Siber Dayanıklılık Yönetmeliği taslağı, KVKK'nın bir günde yayımladığı 11 ihlal bildirimi ve yöneticiler için 7 maddelik hazırlık listesi.">
+<meta property="og:url" content="https://www.thegovernance.com.tr/sayi-17.html">
+<meta property="og:image" content="https://www.thegovernance.com.tr/sayi-17-og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The Governance Sayı 17: Türkiye'nin Yeni Siber Güvenlik Düzeni: Kurumunuz Hazır mı?">
+<meta name="twitter:image" content="https://www.thegovernance.com.tr/sayi-17-og.png">
+<meta property="og:locale" content="tr_TR">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="article:published_time" content="2026-11-30">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=DM+Mono:wght@300;400&family=Instrument+Sans:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bordo:#8C1F0D; --bordo-m:#B5341A; --ink:#111009; --paper:#F5F2EC; --cream:#EAE5DB;
+    --rule:#C8C2B6; --mid:#3D3A34; --light:#6E6A62; --white:#FFFFFF; --gold:#9A7B3A;
+  }
+  *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+  body{background:var(--paper);color:var(--ink);font-family:'Instrument Sans',sans-serif;font-size:15px;line-height:1.75;max-width:680px;margin:0 auto;padding:0 22px 100px}
+  a{color:var(--bordo)}
+  .sitenav{display:flex;flex-wrap:wrap;gap:14px;justify-content:flex-end;padding:10px 0;font-family:'DM Mono',monospace;font-size:9px;letter-spacing:.14em;text-transform:uppercase}
+  .sitenav a{color:var(--light);text-decoration:none}
+  .nameplate{border-top:4px solid var(--ink);padding-top:22px;display:flex;justify-content:space-between;align-items:flex-end}
+  .brand{font-family:'Cormorant Garamond',serif;font-size:48px;font-weight:700;letter-spacing:-2px;line-height:.95;color:var(--ink);text-decoration:none}
+  .brand em{font-style:normal;color:var(--bordo)}
+  .meta{text-align:right;padding-bottom:4px}
+  .meta-row{display:block;font-family:'DM Mono',monospace;font-size:9.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--light);line-height:1.9}
+  .audience-bar{background:var(--ink);color:var(--paper);padding:7px 14px;font-family:'DM Mono',monospace;font-size:9px;letter-spacing:.13em;text-transform:uppercase;margin:6px 0 32px}
+  .hero{border-bottom:1px solid var(--rule);padding-bottom:26px;margin-bottom:30px}
+  .kicker{font-family:'DM Mono',monospace;font-size:9px;letter-spacing:.22em;text-transform:uppercase;color:var(--bordo);margin-bottom:12px;display:block}
+  .hero h1{font-family:'Cormorant Garamond',serif;font-size:38px;font-weight:700;line-height:1.08;letter-spacing:-.5px;margin-bottom:14px}
+  .hero-lead{font-size:15.5px;line-height:1.8;color:var(--mid)}
+  .toc{list-style:none;margin-top:20px;border-top:1px solid var(--rule)}
+  .toc li{display:flex;gap:12px;padding:8px 0;border-bottom:1px solid var(--rule);font-size:13.5px}
+  .toc span{font-family:'DM Mono',monospace;font-size:10px;color:var(--bordo);min-width:22px;padding-top:2px}
+  .toc a{color:var(--ink);text-decoration:none}
+  .section-rule{display:flex;align-items:center;gap:12px;margin:40px 0 18px;font-family:'DM Mono',monospace;font-size:8.5px;letter-spacing:.22em;text-transform:uppercase;color:var(--light)}
+  .section-rule::before{content:'';width:20px;height:2px;background:var(--bordo);flex-shrink:0}
+  .section-rule::after{content:'';flex:1;height:1px;background:var(--rule)}
+  .article h2{font-family:'Cormorant Garamond',serif;font-size:25px;font-weight:700;line-height:1.18;margin-bottom:10px}
+  .article h3{font-family:'Cormorant Garamond',serif;font-size:19px;font-weight:700;margin:22px 0 6px}
+  .hr{width:28px;height:2px;background:var(--bordo);margin-bottom:14px}
+  .article p{font-size:14.5px;line-height:1.85;color:var(--mid);margin-bottom:10px}
+  .status{display:inline-block;font-family:'DM Mono',monospace;font-size:8.5px;letter-spacing:.14em;text-transform:uppercase;padding:3px 8px;margin:0 6px 10px 0;border:1px solid var(--bordo);color:var(--bordo)}
+  .status.solid{background:var(--bordo);color:var(--white)}
+  .pq{border-left:2px solid var(--bordo);padding:2px 16px;margin:18px 0;font-family:'Cormorant Garamond',serif;font-style:italic;font-size:18px;line-height:1.5;color:var(--ink)}
+  .source-tag{display:inline-block;font-family:'DM Mono',monospace;font-size:8px;letter-spacing:.08em;color:var(--light);background:var(--cream);border:1px solid var(--rule);padding:3px 8px;margin:6px 6px 0 0;text-decoration:none;line-height:1.5}
+  .view{background:var(--white);border:1px solid var(--bordo);border-top:3px solid var(--bordo);padding:18px 22px 16px;margin:22px 0 0}
+  .view-label,.takeaway-label{font-family:'DM Mono',monospace;font-size:8px;letter-spacing:.22em;text-transform:uppercase;color:var(--bordo);margin-bottom:8px;display:block}
+  .view p{font-family:'Cormorant Garamond',serif;font-size:17.5px;font-weight:600;line-height:1.5;color:var(--ink);margin:0}
+  .takeaway{background:var(--cream);border-left:3px solid var(--bordo);padding:16px 20px;margin:18px 0 0}
+  .takeaway ul{list-style:none;display:flex;flex-direction:column;gap:7px}
+  .takeaway li{font-size:13.5px;line-height:1.55;padding-left:16px;position:relative}
+  .takeaway li::before{content:'→';position:absolute;left:0;color:var(--bordo);font-size:11px}
+  .note{font-family:'DM Mono',monospace;font-size:8.5px;letter-spacing:.04em;color:var(--light);line-height:1.6;margin-top:8px}
+  figure{margin:24px 0}
+  figcaption{font-family:'DM Mono',monospace;font-size:8.5px;letter-spacing:.04em;color:var(--light);line-height:1.6;margin-top:8px}
+  .fig-title{font-family:'Cormorant Garamond',serif;font-size:19px;font-weight:700;margin-bottom:4px;line-height:1.2}
+  .fig-sub{font-size:12.5px;color:var(--mid);margin-bottom:14px}
+  /* EDITOR NOTE */
+  .ednote{background:var(--cream);padding:22px 22px 18px;border-top:3px solid var(--ink)}
+  .ednote p{font-size:14.5px;line-height:1.8;color:var(--mid);margin-bottom:10px}
+  .ednote .sig{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:20px;color:var(--ink)}
+  /* RADAR */
+  .radar-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+  .rcard{background:var(--ink);color:#D0CBC3;padding:16px 16px 14px;display:flex;flex-direction:column;gap:6px}
+  .rcard .rtop{display:flex;justify-content:space-between;gap:8px;font-family:'DM Mono',monospace;font-size:8px;letter-spacing:.14em;text-transform:uppercase}
+  .rtag{padding:2px 7px;border:1px solid #E07060;color:#E07060}
+  .rtag.izle{border-color:var(--gold);color:#C9A75A}
+  .rtag.trend{border-color:#8FA3B8;color:#AFC0D2}
+  .rregion{color:rgba(255,255,255,.5)}
+  .rcard h4{font-family:'Cormorant Garamond',serif;font-size:17px;font-weight:700;color:var(--white);line-height:1.25}
+  .rcard .rmeta{font-family:'DM Mono',monospace;font-size:8.5px;color:rgba(255,255,255,.45);letter-spacing:.06em}
+  .rcard p{font-size:12.5px;line-height:1.55}
+  .rcard a{font-family:'DM Mono',monospace;font-size:8.5px;color:#E07060;text-decoration:none;margin-top:auto}
+  .rlegend{font-family:'DM Mono',monospace;font-size:8.5px;color:var(--light);margin-top:10px;line-height:1.6}
+  /* TIERS */
+  .tiers{display:flex;flex-direction:column;gap:6px}
+  .tier{padding:14px 16px;border-left:4px solid var(--bordo)}
+  .tier.t1{background:var(--cream);border-left-color:var(--rule)}
+  .tier.t2{background:#E2D6C9;border-left-color:var(--bordo-m)}
+  .tier.t3{background:var(--ink);color:#D0CBC3;border-left-color:var(--bordo)}
+  .tier-head{display:flex;justify-content:space-between;gap:10px;align-items:baseline;margin-bottom:6px}
+  .tier-name{font-family:'Cormorant Garamond',serif;font-size:18px;font-weight:700}
+  .tier.t3 .tier-name{color:var(--white)}
+  .tier-who{font-family:'DM Mono',monospace;font-size:8px;letter-spacing:.12em;text-transform:uppercase;opacity:.75;text-align:right}
+  .tier ul{list-style:none;font-size:13px;line-height:1.55;display:flex;flex-direction:column;gap:4px}
+  .tier li::before{content:'· ';color:var(--bordo)}
+  .tier.t3 li::before{color:#E07060}
+  .art{font-family:'DM Mono',monospace;font-size:8.5px;opacity:.7}
+  /* CLOCK */
+  .clock{display:grid;grid-template-columns:repeat(3,1fr);gap:2px;background:var(--rule);border:1px solid var(--rule);margin-top:10px}
+  .clock div{background:var(--paper);padding:14px 10px;text-align:center}
+  .clock b{display:block;font-family:'Cormorant Garamond',serif;font-size:34px;color:var(--bordo);line-height:1}
+  .clock span{font-size:11.5px;color:var(--mid);line-height:1.4;display:block;margin-top:6px}
+  /* BARS */
+  .bars{display:flex;flex-direction:column;gap:8px}
+  .bar-row{display:grid;grid-template-columns:130px 1fr 26px;gap:10px;align-items:center;font-size:12.5px}
+  .bar-track{background:var(--cream);height:18px;position:relative}
+  .bar-fill{background:var(--bordo);height:100%}
+  .bar-fill.soft{background:var(--bordo-m);opacity:.75}
+  .bar-fill.grey{background:var(--light);opacity:.6}
+  .bar-val{font-family:'DM Mono',monospace;font-size:11px;text-align:right}
+  /* CONCENTRATION */
+  .conc{background:var(--ink);padding:22px 20px}
+  .conc-num{font-family:'Cormorant Garamond',serif;font-size:64px;font-weight:700;color:var(--white);line-height:1}
+  .conc-num em{font-style:normal;color:var(--bordo-m);font-size:40px}
+  .conc p{font-size:13px;color:rgba(255,255,255,.8);margin:8px 0 14px}
+  .stack{display:flex;height:26px;width:100%}
+  .stack .a{background:var(--bordo-m);width:84.4%}
+  .stack .b{background:rgba(255,255,255,.25);width:15.6%}
+  .stack-legend{display:flex;justify-content:space-between;font-family:'DM Mono',monospace;font-size:9px;color:rgba(255,255,255,.6);margin-top:6px;gap:10px}
+  /* TABLE */
+  .tbl-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
+  table{border-collapse:collapse;width:100%;font-size:12.5px;line-height:1.5;min-width:480px}
+  caption{text-align:left;font-family:'Cormorant Garamond',serif;font-size:19px;font-weight:700;padding-bottom:8px}
+  th,td{border-bottom:1px solid var(--rule);padding:9px 8px;text-align:left;vertical-align:top}
+  thead th{background:var(--ink);color:var(--paper);font-family:'DM Mono',monospace;font-size:8.5px;letter-spacing:.12em;text-transform:uppercase;font-weight:400}
+  tbody th{font-family:'DM Mono',monospace;font-size:9px;letter-spacing:.08em;text-transform:uppercase;color:var(--bordo);font-weight:400;width:24%}
+  /* FLOW */
+  .flow{display:flex;flex-direction:column;gap:0}
+  .step{display:grid;grid-template-columns:34px 1fr;gap:12px;padding:12px 0;border-bottom:1px dashed var(--rule)}
+  .step:last-child{border-bottom:none}
+  .step .n{font-family:'Cormorant Garamond',serif;font-size:26px;font-weight:700;color:var(--bordo);line-height:1}
+  .step h5{font-family:'DM Mono',monospace;font-size:9px;letter-spacing:.16em;text-transform:uppercase;color:var(--ink);margin-bottom:4px}
+  .step p{font-size:13.5px;margin:0}
+  .vtag{font-family:'DM Mono',monospace;font-size:7.5px;letter-spacing:.12em;text-transform:uppercase;padding:1px 6px;margin-left:6px;border:1px solid var(--rule);color:var(--light)}
+  .vtag.ok{border-color:#4E7A4E;color:#4E7A4E}
+  .vtag.no{border-color:var(--bordo);color:var(--bordo)}
+  /* STATS */
+  .data-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:2px;background:var(--rule);border:1px solid var(--rule)}
+  .data-card{background:var(--paper);padding:18px 14px}
+  .data-num{font-family:'Cormorant Garamond',serif;font-size:38px;font-weight:700;color:var(--bordo);line-height:1;margin-bottom:6px}
+  .data-desc{font-size:12px;line-height:1.5;color:var(--mid)}
+  /* CHECKLIST */
+  .check{background:var(--white);border:1px solid var(--ink);padding:22px 20px}
+  .check-head{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:6px;gap:10px}
+  .check-head h3{font-family:'Cormorant Garamond',serif;font-size:22px;font-weight:700;margin:0}
+  .counter{font-family:'DM Mono',monospace;font-size:13px;color:var(--bordo);white-space:nowrap}
+  .progress{height:4px;background:var(--cream);margin:10px 0 14px}
+  .progress div{height:100%;width:0;background:var(--bordo);transition:width .2s}
+  .check label{display:grid;grid-template-columns:22px 1fr;gap:10px;padding:10px 0;border-bottom:1px solid var(--cream);font-size:13.8px;line-height:1.5;cursor:pointer}
+  .check label:last-of-type{border-bottom:none}
+  .check input{width:18px;height:18px;accent-color:var(--bordo);margin-top:2px}
+  .check small{display:block;font-family:'DM Mono',monospace;font-size:8.5px;color:var(--light);margin-top:2px}
+  /* TIMELINE */
+  .timeline{list-style:none;border-left:2px solid var(--bordo);margin-left:6px}
+  .timeline li{position:relative;padding:0 0 18px 20px}
+  .timeline li::before{content:'';position:absolute;left:-7px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--bordo)}
+  .timeline li.tbd::before{background:var(--paper);border:2px solid var(--bordo)}
+  .tl-date{font-family:'DM Mono',monospace;font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--bordo)}
+  .tl-what{font-family:'Cormorant Garamond',serif;font-size:17px;font-weight:700;line-height:1.25}
+  .tl-desc{font-size:12.8px;color:var(--mid);line-height:1.55}
+  /* CLOSING */
+  .closing-q{background:var(--ink);color:var(--paper);padding:36px 28px;margin:44px 0 30px;text-align:center}
+  .cq-label{font-family:'DM Mono',monospace;font-size:8.5px;letter-spacing:.25em;text-transform:uppercase;color:#E07060;margin-bottom:14px;display:block}
+  .closing-q h3{font-family:'Cormorant Garamond',serif;font-size:25px;font-weight:700;line-height:1.3;color:var(--white);max-width:540px;margin:0 auto 12px}
+  .closing-q p{font-size:13.5px;color:rgba(255,255,255,.72);max-width:520px;margin:0 auto;line-height:1.7}
+  .cta-block{background:var(--bordo);padding:30px 24px;margin:30px 0;text-align:center}
+  .cta-block h3{font-family:'Cormorant Garamond',serif;font-size:24px;font-weight:700;color:var(--white);margin-bottom:10px;line-height:1.2}
+  .cta-block ul{list-style:none;text-align:left;max-width:440px;margin:0 auto 20px;color:rgba(255,255,255,.88);font-size:13.5px;line-height:1.6}
+  .cta-block li{padding:4px 0 4px 18px;position:relative}
+  .cta-block li::before{content:'→';position:absolute;left:0;color:#F2B8A8}
+  .cta-btn{font-family:'DM Mono',monospace;font-size:10px;letter-spacing:.15em;text-transform:uppercase;padding:13px 22px;text-decoration:none;display:inline-block;background:var(--white);color:var(--bordo)}
+  .cta-sub{font-size:11.5px;color:rgba(255,255,255,.7);margin-top:12px}
+  .refs{list-style:decimal;padding-left:20px;font-size:12px;line-height:1.6;color:var(--mid)}
+  .refs li{margin-bottom:6px}
+  .refs a{word-break:break-word}
+  .closer{border-top:3px double var(--ink);padding-top:20px;margin-top:30px;font-size:12px;color:var(--light);line-height:1.7}
+  .note,figcaption,.source-tag,.rlegend,.art,.check small,.rcard .rmeta,.rcard a,.stack-legend,.vtag{font-size:11px!important;letter-spacing:.02em!important}
+  .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+  @media (max-width:560px){
+    .brand{font-size:34px}
+    .hero h1{font-size:28px}
+    .radar-grid{grid-template-columns:1fr}
+    .data-grid{grid-template-columns:1fr}
+    .bar-row{grid-template-columns:105px 1fr 22px;font-size:11.5px}
+    .clock b{font-size:28px}
+    .tier-head{flex-direction:column;gap:2px}
+    .tier-who{text-align:left}
+  }
+</style>
+</head>
+<body>
+
+<nav class="sitenav" aria-label="Site menüsü">
+  <a href="https://www.thegovernance.com.tr/#bulten">Bülten</a>
+  <a href="https://www.thegovernance.com.tr/iso-27001-nedir.html">Rehberler</a>
+  <a href="https://www.thegovernance.com.tr/arac-kutuphanesi.html">Araçlar</a>
+  <a href="https://www.thegovernance.com.tr/hakkimizda.html">Hakkımızda</a>
+  <a href="https://www.thegovernance.com.tr/en/">EN</a>
+</nav>
+
+<header class="nameplate">
+  <a class="brand" href="https://www.thegovernance.com.tr/">The<em>.</em><br>Governance</a>
+  <div class="meta">
+    <span class="meta-row">Sayı 17 · 30 Kasım 2026</span>
+    <span class="meta-row">Kurumsal Risk &amp; Yönetişim</span>
+    <span class="meta-row">Haftalık · Türkçe · Bağımsız</span>
+  </div>
+</header>
+
+<div class="audience-bar">Yönetim Kurulu · CIO · CISO · İç Denetim · Risk &amp; Uyum · COO · Tedarik Zinciri</div>
+
+<main>
+<section class="hero">
+  <span class="kicker">Bu Sayının Odağı · Siber Dayanıklılık</span>
+  <h1>Türkiye'nin Yeni Siber Güvenlik Düzeni: Kurumunuz Hazır mı?</h1>
+  <p class="hero-lead">Siber Dayanıklılık ve Denetim Yönetmeliği taslakları, kurumların risk, bütçe, denetim ve operasyonel dayanıklılık sorumluluklarını yeniden şekillendirebilir. Metinler henüz taslak; ancak kuracakları düzenin iskeleti artık okunabilir durumda.</p>
+  <ol class="toc">
+    <li><span>01</span><a href="#editor">Editörün Notu</a></li>
+    <li><span>02</span><a href="#radar">Governance Radar</a></li>
+    <li><span>03</span><a href="#bigpicture">The Big Picture: Siber yükümlülüğün üç katı</a></li>
+    <li><span>04</span><a href="#data">Data Intelligence: KVKK'nın aynı gün yayımladığı 11 ihlal bildirimi</a></li>
+    <li><span>05</span><a href="#global">Global Perspective: Ankara ve Londra aynı hafta</a></li>
+    <li><span>06</span><a href="#anatomy">Anatomy of Failure: Üçüncü taraf kaynaklı ihlaller</a></li>
+    <li><span>07</span><a href="#audit">Internal Audit Watch: NYSE'nin beş yıllık teklifi</a></li>
+    <li><span>08</span><a href="#ai">AI Governance Watch: 2 Aralık eşiği</a></li>
+    <li><span>09</span><a href="#checklist">Yönetici Hazırlık Listesi</a></li>
+    <li><span>10</span><a href="#calendar">Düzenleyici Takvim</a></li>
+  </ol>
+</section>
+
+<!-- 01 EDITOR -->
+<section id="editor" aria-labelledby="h-editor">
+  <div class="section-rule">01 · Editörün Notu</div>
+  <div class="ednote">
+    <h2 id="h-editor" class="sr-only">Editörün Notu</h2>
+    <p>7545 sayılı Siber Güvenlik Kanunu 19 Mart 2025'te Resmî Gazete'de yayımlandı. Yirmi ay sonra, 18 Kasım'da, kanunun kurumlardan tam olarak ne isteyeceğini madde madde anlatan ilk uygulama metinleri kamuoyunun görüşüne açıldı.</p>
+    <p>Bu metinleri okurken dikkatimi çeken şey teknik maddeler olmadı. Taslak, siber güvenliği BT departmanının teknik bir başlığı olmaktan çıkarıyor ve üst yönetimin imza attığı bir yönetim sistemine dönüştürüyor. Risk işleme kararlarını yönetim onaylıyor, yıllık faaliyet raporunu üst yönetim onaylıyor, kritik altyapıda ayrı bir siber güvenlik bütçesi isteniyor.</p>
+    <p>Bu sayıda taslağı madde numaralarıyla okudum, aynı hafta yayımlanan KVKK ihlal bildirimleriyle ve İngiltere'nin yaklaşımıyla karşılaştırdım. Sonunda kurumunuzda bu hafta kullanabileceğiniz yedi maddelik bir hazırlık listesi bulacaksınız.</p>
+    <p class="sig">Ecem</p>
+  </div>
+</section>
+
+<!-- 02 RADAR -->
+<section id="radar" aria-labelledby="h-radar">
+  <div class="section-rule">02 · Governance Radar</div>
+  <h2 id="h-radar" class="sr-only">Governance Radar</h2>
+  <div class="radar-grid">
+    <article class="rcard">
+      <div class="rtop"><span class="rtag">Gündem</span><span class="rregion">Türkiye · Siber</span></div>
+      <h4>Siber Dayanıklılık ve Denetim yönetmelik taslakları görüşe açıldı</h4>
+      <span class="rmeta">18 Kasım 2026 · Statü: taslak</span>
+      <p>Kamu ve özel sektör. SOME kurmakla yükümlü kuruluşlara ve kritik altyapıya ek katmanlar getiriliyor.</p>
+      <a href="#bigpicture">→ The Big Picture</a>
+    </article>
+    <article class="rcard">
+      <div class="rtop"><span class="rtag">Gündem</span><span class="rregion">Türkiye · KVKK</span></div>
+      <h4>KVKK bir günde 11 veri ihlali bildirimi yayımladı</h4>
+      <span class="rmeta">25 Kasım 2026 · Kurul kararıyla ilan</span>
+      <p>Turizm, eğitim, finansal danışmanlık, ilaç ve inşaat. Üç bildirim fidye yazılımına ilişkin.</p>
+      <a href="#data">→ Data Intelligence</a>
+    </article>
+    <article class="rcard">
+      <div class="rtop"><span class="rtag">Gündem</span><span class="rregion">AB · Veri Koruma</span></div>
+      <h4>AP, Omnibus IV'ü kabul etti: GDPR Md. 30 kayıt muafiyeti 1.000 çalışan altına genişliyor</h4>
+      <span class="rmeta">24 Kasım 2026 · Statü: Konsey kabulü bekleniyor</span>
+      <p>Yüksek riskli işlemeler ve VKG atanmasını gerektiren çekirdek faaliyetler için kayıt yükümlülüğü sürüyor. VERBİS yükümlülüklerini değiştirmez.</p>
+      <a href="#global">→ Türkiye perspektifi</a>
+    </article>
+    <article class="rcard">
+      <div class="rtop"><span class="rtag">Gündem</span><span class="rregion">İngiltere · Finans</span></div>
+      <h4>Bank of England: siber ve operasyonel riskler önemli ölçüde arttı</h4>
+      <span class="rmeta">26 Kasım 2026 · Finansal İstikrar Raporu</span>
+      <p>Tek bir sağlayıcıdaki kesintinin çok sayıda firmayı aynı anda etkileyebileceği vurgulandı.</p>
+      <a href="#ai">→ AI Governance Watch</a>
+    </article>
+    <article class="rcard">
+      <div class="rtop"><span class="rtag izle">İzle</span><span class="rregion">İngiltere · Siber</span></div>
+      <h4>PRA, BoE ve FCA ortak siber dayanıklılık istişaresi</h4>
+      <span class="rmeta">19 Kasım 2026 · Kapanış: 26 Şubat 2027</span>
+      <p>Mevcut kuralların uygulamasına yönelik taslak rehber. Tedarik zinciri ve kurtarma testleri öne çıkıyor.</p>
+      <a href="#global">→ Global Perspective</a>
+    </article>
+    <article class="rcard">
+      <div class="rtop"><span class="rtag izle">İzle</span><span class="rregion">AB · AI</span></div>
+      <h4>AI Act: iki yeni yasak ve Md. 50(2) geçiş süresinin sonu</h4>
+      <span class="rmeta">2 Aralık 2026 · Statü: bağlayıcı tarih</span>
+      <p>2 Ağustos 2026 öncesi piyasadaki üretken AI sistemleri için makine okunur işaretleme yükümlülüğü başlıyor.</p>
+      <a href="#ai">→ AI Governance Watch</a>
+    </article>
+    <article class="rcard">
+      <div class="rtop"><span class="rtag trend">Trend</span><span class="rregion">ABD · İç Denetim</span></div>
+      <h4>SEC, NYSE'nin iç denetim geçiş süresini 5 yıla çıkaran teklifini incelemeye aldı</h4>
+      <span class="rmeta">13 Kasım 2026 · Statü: onay/ret süreci</span>
+      <p>Yeni listelenen şirketler için mevcut süre bir yıl. IIA'ya göre yorum mektuplarının %98'i teklife karşı.</p>
+      <a href="#audit">→ Internal Audit Watch</a>
+    </article>
+    <article class="rcard">
+      <div class="rtop"><span class="rtag trend">Trend</span><span class="rregion">ABD · Üçüncü Taraf</span></div>
+      <h4>JPMorgan Chase, Visa ve Mastercard üçüncü taraf sağlayıcı ihlallerini doğruladı</h4>
+      <span class="rmeta">19 Kasım 2026 · Şirket açıklamaları</span>
+      <p>Üç şirket de kendi sistemlerinin değil, hizmet aldığı sağlayıcıların etkilendiğini bildirdi.</p>
+      <a href="#anatomy">→ Anatomy of Failure</a>
+    </article>
+  </div>
+  <p class="rlegend">GÜNDEM: haftanın somut gelişmesi · İZLE: tamamlanmamış, değişebilir · TREND: yapısal değişim. Bu sınıflandırma editoryaldir; kuruma özel risk derecesi değildir.</p>
+</section>
+
+<!-- 03 BIG PICTURE -->
+<section id="bigpicture" class="article" aria-labelledby="h-big">
+  <div class="section-rule">03 · The Big Picture</div>
+  <span class="status solid">Taslak</span><span class="status">Görüşe açık</span>
+  <h2 id="h-big">Siber Yükümlülük Üç Katlı Kuruluyor: Hangi Katta Olduğunuzu Başkanlık Belirleyecek</h2>
+  <div class="hr"></div>
+
+  <h3>Ne değişti?</h3>
+  <p>Cumhurbaşkanlığı Siber Güvenlik Başkanlığı 18 Kasım 2026'da iki taslak yayımladı: Siber Dayanıklılık Yönetmeliği ve Denetim Yönetmeliği. İlki kurumların neyi yapacağını, ikincisi bunun nasıl denetleneceğini düzenliyor. Siber Dayanıklılık taslağı yükümlülükleri tek bir listede toplamıyor, birbirinin üzerine eklenen üç kat olarak kuruyor.</p>
+
+  <h3>Hukuki statüsü nedir?</h3>
+  <p>Her iki metin de taslak ve bağlayıcı değil. Görüş bildirme süresine ilişkin bilgi Başkanlık duyurusundan teyit edilemedi; sektör kaynaklarının aktarımına göre görüşler 3 Aralık 2026 Perşembe mesai bitimine kadar, her taslak için ayrı form ve e-postayla iletilebiliyor. Taslağın yürürlük maddesine göre (md. 75) SOME yükümlülerine ilişkin beşinci bölüm yayımdan altı ay, kritik altyapıya ilişkin altıncı bölüm bir yıl sonra yürürlüğe girecek. Nihai metin bu süreleri değiştirebilir.</p>
+
+  <figure aria-labelledby="fig1-t">
+    <div class="fig-title" id="fig1-t">Taslağın üç katlı yükümlülük yapısı</div>
+    <div class="fig-sub">Her kat bir alttakinin yükümlülüklerini kapsar ve üzerine ekler.</div>
+    <div class="tiers" role="list">
+      <div class="tier t3" role="listitem">
+        <div class="tier-head"><span class="tier-name">3. Kat · Kritik Altyapı</span><span class="tier-who">Altıncı bölüm · md. 51 ve devamı</span></div>
+        <ul>
+          <li>Doğrudan üst yönetime bağlı siber güvenlik komisyonu, ayrı yıllık siber güvenlik bütçesi <span class="art">md. 51</span></li>
+          <li>Ana ağdan izole, değiştirilemez yedekler; yüksek riskli sistemlerde en az altı ayda bir geri dönüş testi <span class="art">md. 51</span></li>
+          <li>En az üç kişilik BGYS ekibi ve BGYS uygunluk belgesi <span class="art">md. 52</span></li>
+          <li>Kritik veri, yedek, log ve operasyon merkezlerinin Türkiye'de kurulup işletilmesi; istisnalar dışında yurt dışından uzaktan erişim yasağı <span class="art">md. 58</span></li>
+        </ul>
+      </div>
+      <div class="tier t2" role="listitem">
+        <div class="tier-head"><span class="tier-name">2. Kat · Kurumsal SOME yükümlüleri</span><span class="tier-who">Beşinci bölüm · md. 28-50</span></div>
+        <ul>
+          <li>Başkanlığın bildiriminden itibaren bir ay içinde, biri yönetici seviyesinde en az üç kişilik kurumsal SOME <span class="art">md. 23</span></li>
+          <li>Yılda en az bir risk değerlendirmesi; sonuçlar üst yönetime raporlanır, kayıtlar beş yıl saklanır <span class="art">md. 31</span></li>
+          <li>Yetkili bağımsız kuruluşa yılda en az bir sızma testi; rapor ve kayıtlar beş yıl <span class="art">md. 34</span></li>
+          <li>Ayrıcalıklı ve uzaktan erişimde MFA; ayrıcalıklı hesaplara kalıcı yetki tanımlanmaz <span class="art">md. 36-37</span></li>
+          <li>Erişim, yetki kullanımı ve yapılandırma loglarının en az iki yıl saklanması <span class="art">md. 42</span></li>
+          <li>Tedarikçi sözleşmelerinde asgari siber güvenlik, olay bildirimi ve alt yüklenici şartları <span class="art">md. 43</span></li>
+          <li>Üst yönetimin onayladığı yıllık siber güvenlik faaliyet raporu, mart sonuna kadar <span class="art">md. 50</span></li>
+        </ul>
+      </div>
+      <div class="tier t1" role="listitem">
+        <div class="tier-head"><span class="tier-name">1. Kat · Tüm taraflar</span><span class="tier-who">Dördüncü bölüm · md. 26-27</span></div>
+        <ul>
+          <li>Güçlü parola, zararlı yazılım koruması, güncel yazılım, düzenli yedekleme gibi asgari siber hijyen <span class="art">md. 26</span></li>
+          <li>Siber olay, ihlal ve şüpheli durumların Başkanlığa gecikmeksizin bildirimi <span class="art">md. 27</span></li>
+        </ul>
+      </div>
+    </div>
+    <figcaption>Kaynak: Siber Güvenlik Başkanlığı, Siber Dayanıklılık Yönetmeliği Taslağı (18 Kasım 2026), ilgili maddeler. Kapsam: taslak metin; nihai metin farklılaşabilir. Sınıflandırma md. 5 uyarınca Başkanlık tarafından yapılır; Başkanlık kritik altyapı sektörü dışındaki kuruluşlara da SOME yükümlülüğü getirebilir (md. 28/2).</figcaption>
+  </figure>
+
+  <p>İkinci katın bildirim saati ise ayrıca dikkat istiyor. Kurumsal SOME yükümlüleri için taslak, tespit edilen olayların en geç on iki saat içinde bildirilmesini öngörüyor. Birinci ve ikinci seviye olaylar sektörel SOME'ye, üçüncü seviye ve üstü olaylar hem sektörel SOME'ye hem Başkanlığa gidiyor.</p>
+
+  <figure aria-labelledby="fig1b-t">
+    <div class="fig-title" id="fig1b-t">Kurumsal SOME yükümlüleri için bildirim saati</div>
+    <div class="clock">
+      <div><b>12 sa</b><span>İlk bildirim, tespitten itibaren</span></div>
+      <div><b>72 sa</b><span>Güncel durum bildirimi</span></div>
+      <div><b>1 ay</b><span>Detaylı olay raporu</span></div>
+    </div>
+    <figcaption>Kaynak: Siber Dayanıklılık Yönetmeliği Taslağı md. 33(1), (2), (5). Olay seviyeleri md. 14'te beş kademe olarak tanımlanıyor. Kişisel veri ihlallerinde KVKK'ya 72 saatlik bildirim yükümlülüğü ayrıca devam ediyor (Kurul'un 2019/10 sayılı kararı).</figcaption>
+  </figure>
+
+  <h3>Türkiye'deki kurumlar neden önemsemeli?</h3>
+  <p>Çünkü belirleyici soru "ne yapmalıyız" değil, "hangi kattayız" sorusu ve bu sorunun cevabı kurumun elinde değil. Taslağın 5. maddesi Başkanlığa, kuruluşları faaliyet alanı, hizmetin kritikliği, sosyal ve ekonomik etkisi ve siber risk düzeyine göre sınıflandırma yetkisi veriyor. Bir kurumun ikinci kata alındığını öğrenmesiyle SOME'yi kurması arasında bir ay var.</p>
+  <div class="pq">Bir ayda ekip kurulabilir. Ancak sürdürülebilir bir kontrol ortamı bir ayda oluşturulamaz.</div>
+  <p>Burada üç ayrı süre birbirine karıştırılmamalı. Taslağın yürürlük maddesine göre SOME yükümlülerine ilişkin bölüm yayımdan altı ay, kritik altyapı bölümü bir yıl sonra uygulanacak (md. 75). Bir aylık süre ise bu bölüm yürürlükteyken Başkanlığın bir kuruma SOME kurma yükümlülüğünü bildirmesinden itibaren işliyor (md. 23). Taslakta iki yıllık log ve beş yıllık rapor saklama sürelerinin geriye dönük uygulanacağına dair bir hüküm yok.</p>
+  <p>Hazırlığın asıl konusu bu yüzden geçmiş kayıtlar değil, altyapı ve süreç: logları değiştirilemez biçimde tutacak altyapı ve saklama kapasitesi, ayrıcalıklı erişimin kontrolü, yetkili bağımsız kuruluşla yapılacak test süreci ve bulguların üst yönetime raporlanma akışı. Bunların her biri bütçe, satın alma ve kadro kararı gerektiriyor ve bir ayda tamamlanmıyor.</p>
+
+  <h3>Hangi kurumsal fonksiyonlar etkileniyor?</h3>
+  <p><strong>Risk yönetimi:</strong> yıllık siber risk değerlendirmesi ve yönetim onaylı risk işleme. <strong>Uyum:</strong> Başkanlık, sektörel SOME ve KVKK'ya paralel bildirim akışları. <strong>İç denetim:</strong> sızma testi, log ve envanter kayıtlarının denetlenebilirliği, Denetim Yönetmeliği taslağındaki öz denetim. <strong>BT ve bilgi güvenliği:</strong> MFA, ayrıcalıklı erişim, barındırma. <strong>Tedarik:</strong> sözleşme şartları ve erişim iptali. <strong>İş sürekliliği:</strong> iş etki analizi ve tatbikat yükümlülüğü (md. 35).</p>
+
+  <h3>Denetim tarafında ne bekleniyor?</h3>
+  <p>Denetim Yönetmeliği taslağı Başkanlığa yıllık programla ya da program dışı, uzaktan ya da yerinde denetim yetkisi tanıyor; ihbar ve şikâyet üzerine inceleme başlatılabiliyor. Taslak rapordaki bulgulara otuz gün içinde yazılı savunma veriliyor. Komisyon değerlendirmesi sonunda askıya alma, iptal, idari yaptırım ya da suç duyurusu gündeme gelebiliyor. Düzeltici faaliyet süreleri ise metinde belirtilmemiş, uygulama esaslarına bırakılmış.</p>
+
+  <div class="view">
+    <span class="view-label">◆ The Governance Görüşü</span>
+    <p>Taslağın en güçlü maddesi teknik değil, yönetişimsel: risk işleme kararlarını yönetim onaylıyor, faaliyet raporunu üst yönetim imzalıyor, kritik altyapıda bütçe ayrı satıra çıkıyor. Bu, siber güvenlikte "BT bilir" döneminin sonunun hukuki ifadesi. Yönetim kurulunun soracağı ilk soru "uyumlu muyuz" değil, "sınıflandırılırsak ilk gün hangi süreçlerimiz çalışır durumda olacak" olmalı.</p>
+  </div>
+
+  <div class="takeaway">
+    <span class="takeaway-label">⚡ Yönetim kurulu bu soruları sormalı</span>
+    <ul>
+      <li>Faaliyet alanımız ve hizmet kritikliğimiz düşünüldüğünde hangi kata alınma ihtimalimiz var?</li>
+      <li>Log altyapımız ve saklama kapasitemiz iki yıllık saklamayı, test sürecimiz beş yıllık rapor arşivini karşılayacak şekilde planlandı mı?</li>
+      <li>Siber güvenlik bütçemiz BT bütçesinin içinde mi, ayrı izlenebiliyor mu?</li>
+      <li>Kritik sistemlerimizden hangilerine yurt dışından erişiliyor ya da yurt dışında barındırılıyor?</li>
+    </ul>
+  </div>
+  <a class="source-tag" href="https://cdn.siberguvenlik.gov.tr/public/news/siber-dayaniklilik-yonetmeligi.pdf" target="_blank" rel="noopener">Kaynak: Siber Dayanıklılık Yönetmeliği Taslağı (PDF)</a>
+  <a class="source-tag" href="https://cdn.siberguvenlik.gov.tr/public/news/denetim_yonetmeligi_taslagi.pdf" target="_blank" rel="noopener">Kaynak: Denetim Yönetmeliği Taslağı (PDF)</a>
+  <a class="source-tag" href="https://siberguvenlik.gov.tr/haberler/detay/dayaniklilik-yonetmeligi" target="_blank" rel="noopener">Başkanlık duyurusu, 18 Kasım 2026</a>
+</section>
+
+<!-- 04 DATA -->
+<section id="data" class="article" aria-labelledby="h-data">
+  <div class="section-rule">04 · Data Intelligence</div>
+  <h2 id="h-data">KVKK Bir Günde 11 Veri İhlali Bildirimi Yayımladı: Risk Nerede Yoğunlaşıyor?</h2>
+  <div class="hr"></div>
+  <p>KVKK, 25 Kasım 2026'da Kurul kararlarıyla 11 veri ihlali bildirimini internet sitesinde ilan etti. İhlaller farklı tarihlerde gerçekleşti; aynı gün yayımlanan, bunlara ilişkin duyurular. Bildirimlerin altısında etkilenen kişi sayısı açıklandı; diğer beşinde kapsamın belirlenmesine yönelik çalışmalar sürüyor. Kurumun ilanı, ilgili kuruluşlar hakkında kesinleşmiş bir yaptırım kararı anlamına gelmiyor.</p>
+
+  <figure aria-labelledby="fig2-t">
+    <div class="fig-title" id="fig2-t">Bildirimlerde belirtilen ihlal nedenleri</div>
+    <div class="fig-sub">KVKK, 25 Kasım 2026 · 11 bildirim</div>
+    <div class="bars" role="img" aria-label="Fidye yazılımı 3, yetkisiz erişim 3, yazılım bileşeni zafiyeti 2, bulut erişim kuralı hatası 1, oltalama 1, belirtilmemiş 1">
+      <div class="bar-row"><span>Fidye yazılımı</span><div class="bar-track"><div class="bar-fill" style="width:100%"></div></div><span class="bar-val">3</span></div>
+      <div class="bar-row"><span>Yetkisiz erişim</span><div class="bar-track"><div class="bar-fill" style="width:100%"></div></div><span class="bar-val">3</span></div>
+      <div class="bar-row"><span>Yazılım bileşeni zafiyeti</span><div class="bar-track"><div class="bar-fill soft" style="width:66.7%"></div></div><span class="bar-val">2</span></div>
+      <div class="bar-row"><span>Bulut erişim kuralı</span><div class="bar-track"><div class="bar-fill soft" style="width:33.3%"></div></div><span class="bar-val">1</span></div>
+      <div class="bar-row"><span>Oltalama</span><div class="bar-track"><div class="bar-fill soft" style="width:33.3%"></div></div><span class="bar-val">1</span></div>
+      <div class="bar-row"><span>Belirtilmemiş</span><div class="bar-track"><div class="bar-fill grey" style="width:33.3%"></div></div><span class="bar-val">1</span></div>
+    </div>
+    <figcaption>Kaynak: KVKK kamuoyu duyuruları, 25 Kasım 2026, haber kaynaklarındaki aktarımlar üzerinden. Metodoloji: nedenler, bildirimlerdeki ifadelere göre The Governance tarafından gruplandı. "Yetkisiz erişim" grubu; ele geçirilmiş yönetici kimlik bilgisiyle panele erişim, sunuculara tehdit aktörü erişimi ve gizli yönetici hesabı oluşturulması vakalarını içerir. "Yazılım bileşeni zafiyeti" grubundaki vakalardan biri üçüncü taraf yazılım bileşenidir.</figcaption>
+  </figure>
+
+  <figure aria-labelledby="fig3-t">
+    <div class="conc">
+      <div class="fig-title" id="fig3-t" style="color:#fff">Kişi sayısı açıklanan en büyük bildirim</div>
+      <div class="conc-num">769.779</div>
+      <p>Bir kredi danışmanlığı şirketinde, bir yöneticinin kimlik bilgileriyle müşteri ilişkileri yönetimi paneline yetkisiz erişim sağlandı. Etkilenenler müşteriler ve eşleri; kimlik, iletişim, gelir, kredi notu ve borç bilgileri dahil.</p>
+    </div>
+    <figcaption>Kaynak: KVKK kamuoyu duyurusu, 25 Kasım 2026; rakam, duyurunun birden fazla haber kaynağındaki aktarımına dayanmaktadır (Memurlar.net, Haberton, Kocaeli TV). Bildirimler arasında mükerrer kişi olup olmadığı bilinmediği için toplam etki oranı verilmemiştir.</figcaption>
+  </figure>
+
+  <p>Bildirimlerdeki tespit süreleri de dikkat çekici. Üç kuruluş ihlali başladığı gün fark etti. En yüksek kişi sayısının açıklandığı vakada tespit iki gün, bir ödeme altyapısı sağlayıcısında on gün sürdü (haber aktarımlarına göre). Bir uluslararası spor federasyonunda saldırganın gizli yönetici hesapları oluşturduğu ihlal yaklaşık üç ay sonra tespit edildi.</p>
+
+  <div class="view">
+    <span class="view-label">◆ The Governance Görüşü</span>
+    <p>Risk değerlendirmeleri çoğunlukla bir olayın gerçekleşme olasılığına bakar. Bu tabloda ise asıl soru etkinin nerede yoğunlaştığı. Kişi sayısı açıklanan en büyük bildirimde kapı, tek bir yöneticinin kimlik bilgileriyle açıldı. Kurumlar risk değerlendirmelerinde tek bir ayrıcalıklı hesabın yaratabileceği etki yoğunlaşmasını yeterince değerlendiriyor mu? Siber Dayanıklılık taslağının ayrıcalıklı hesaplara kalıcı yetki tanımlanmasını yasaklayan 37. maddesi tam olarak bu soruya cevap veriyor.</p>
+  </div>
+  <a class="source-tag" href="https://www.kvkk.gov.tr/veri-ihlali-bildirimi" target="_blank" rel="noopener">Kaynak: KVKK · Veri İhlali Bildirimleri</a>
+</section>
+
+<!-- 05 GLOBAL -->
+<section id="global" class="article" aria-labelledby="h-global">
+  <div class="section-rule">05 · Global Perspective</div>
+  <h2 id="h-global">Ankara ve Londra Aynı Hafta: Kural Seti ile Beklenti Rehberi</h2>
+  <div class="hr"></div>
+  <p>Türkiye'nin taslakları görüşe açılmasından bir gün sonra, 19 Kasım'da İngiltere'de PRA, Bank of England ve FCA siber risk ve dayanıklılık yönetimine ilişkin ortak bir istişare başlattı. FCA'nın açıklamasına göre Ekim 2026'da kuruma bildirilen aylık siber olay sayısı son beş yılın en yüksek ikinci seviyesine ulaştı. </p>
+
+  <figure>
+    <div class="tbl-wrap">
+    <table>
+      <caption>İki yaklaşım yan yana</caption>
+      <thead><tr><th scope="col">Başlık</th><th scope="col">Türkiye · Siber Dayanıklılık Yönetmeliği Taslağı</th><th scope="col">İngiltere · CP17/26 · GC26/9</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Hukuki niteliği</th><td>Taslak yönetmelik; yürürlüğe girerse bağlayıcı</td><td>Mevcut kuralların uygulamasına ilişkin taslak rehber</td></tr>
+        <tr><th scope="row">Kapsam</th><td>Siber uzaydaki tüm taraflar; Başkanlık sınıflandırmasına göre katmanlı</td><td>PRA ve FCA'nın düzenlediği finansal kuruluşlar ve piyasa altyapıları</td></tr>
+        <tr><th scope="row">Test</th><td>Yılda en az bir sızma testi, Başkanlık yetkili bağımsız kuruluş; rapor beş yıl (md. 34)</td><td>Orantılı olduğu durumlarda masa başı tatbikatın ötesinde, sıfırdan yeniden kurulum dahil kurtarma testleri</td></tr>
+        <tr><th scope="row">Tedarik zinciri</th><td>Sözleşmelerde asgari güvenlik, bildirim ve alt yüklenici şartları (md. 43)</td><td>Üçüncü taraf ve tedarik zinciri kontrolleri</td></tr>
+        <tr><th scope="row">Görüş penceresi</th><td>18 Kasım'dan 3 Aralık 2026'ya kadar, yaklaşık 15 gün (ikincil kaynak)</td><td>19 Kasım 2026'dan 26 Şubat 2027'ye kadar, yaklaşık 14 hafta</td></tr>
+      </tbody>
+    </table>
+    </div>
+    <figcaption>Kaynaklar: Siber Güvenlik Başkanlığı taslak metni; PRA CP17/26 ve FCA GC26/9 sayfaları ile FCA basın açıklaması (19 Kasım 2026). Türkiye tarafındaki görüş tarihi ikincil kaynaklara dayanmaktadır. Kurtarma testi ifadesi istişare metnine ilişkin basın aktarımından alınmıştır.</figcaption>
+  </figure>
+
+  <div class="view">
+    <span class="view-label">◆ The Governance Görüşü</span>
+    <p>Kural seti kontrol listesi üretir; beklenti rehberi muhakeme ister. Türkiye'nin yaklaşımı ölçülebilir ve denetlenebilir, ama "yılda bir test yaptık" demeyi de kolaylaştırır. Asıl farkı yaratacak olan, testin kapsamını kimin belirlediği ve bulguların yönetim kuruluna nasıl ulaştığı. On beş günlük görüş penceresi ise sektör derneklerinin ve büyük kurumların bu hafta harekete geçmesini gerektiriyor.</p>
+  </div>
+  <div class="takeaway" style="background:var(--white);border-left-color:var(--gold)">
+    <span class="takeaway-label" style="color:var(--gold)">Kısa Not · GDPR Omnibus IV ve Türkiye perspektifi</span>
+    <p style="font-size:13.8px;line-height:1.7;margin:0">Avrupa Parlamentosu 24 Kasım'da Omnibus IV'ü kabul etti; Konsey'in resmi kabulü ve AB Resmî Gazetesi'nde yayım bekleniyor, yani düzenleme henüz yürürlükte değil. Uzlaşı metnine göre GDPR Md. 30'daki işleme faaliyetleri kaydı yükümlülüğü, 1.000'den az kişi çalıştıran işletme ve kuruluşlara uygulanmayacak. İki istisna var: Md. 35 anlamında yüksek risk doğurması muhtemel bir işleme faaliyeti ve Md. 37(1)(b) veya (c) uyarınca veri koruma görevlisi atanmasını gerektiren çekirdek faaliyetler. Bu durumlarda kayıt yalnızca o faaliyet için tutulur. Muafiyet kayıt yükümlülüğüyle sınırlı; veri koruma görevlisi atama yükümlülüğünü değiştirmiyor. KVKK kapsamındaki VERBİS kaydı ve veri envanteri yükümlülükleri ise ayrı bir rejim ve bu gelişmeden etkilenmiyor. AB'de iştiraki olan Türk grupları için pratik sonuç: AB tarafında kayıt yükü hafifleyebilir, Türkiye tarafında aynı kalır. Tek bir envanterden iki farklı çıktı üretebilen kurum avantajlı olacak.</p>
+  </div>
+  <a class="source-tag" href="https://data.consilium.europa.eu/doc/document/ST-10978-2026-INIT/en/pdf" target="_blank" rel="noopener">Kaynak: Konsey uzlaşı metni ST 10978/26</a>
+  <a class="source-tag" href="https://www.bankofengland.co.uk/prudential-regulation/publication/2026/november/cyber-risk-and-resilience-management-consultation-paper" target="_blank" rel="noopener">Kaynak: PRA CP17/26</a>
+  <a class="source-tag" href="https://www.fca.org.uk/news/press-releases/uk-financial-watchdogs-clarify-cyber-expectations-attacks-rise" target="_blank" rel="noopener">Kaynak: FCA basın açıklaması</a>
+</section>
+
+<!-- 06 ANATOMY -->
+<section id="anatomy" class="article" aria-labelledby="h-anat">
+  <div class="section-rule">06 · Anatomy of Failure</div>
+  <h2 id="h-anat">Müşteri Verisi Sizin Sisteminizde Olmak Zorunda Değil: Finans Sektöründe Üçüncü Taraf Kaynaklı İhlaller</h2>
+  <div class="hr"></div>
+  <p>19 Kasım 2026'da JPMorgan Chase, Visa ve Mastercard, n0n adlı grubun kendileriyle ilişkilendirdiği verileri yayımlamasının ardından üçüncü taraf hizmet sağlayıcılarında yaşanan olayları doğruladı. Üç şirket de kendi sistemlerinin etkilenmediğini ve kart numaralarının sızmadığını açıkladı. Üç şirketin aynı sağlayıcı nedeniyle etkilendiği resmi olarak doğrulanmadı.</p>
+
+  <figure aria-labelledby="fig-anat">
+    <div class="fig-title" id="fig-anat">Olaydan derse</div>
+    <div class="flow">
+      <div class="step"><span class="n">1</span><div><h5>Olay <span class="vtag ok">Doğrulandı</span></h5><p>Chase: üçüncü taraf bir sitedeki sınırlı müşteri ve pazarlama verisi. Visa: Asya-Pasifik'teki bir hizmet sağlayıcı. Mastercard: belirli bir avantaj programındaki kart sahiplerinin e-posta adresleri.</p></div></div>
+      <div class="step"><span class="n">2</span><div><h5>Kontrol zafiyeti <span class="vtag no">Açıklanmadı</span></h5><p>Sağlayıcıların nasıl ihlal edildiği ve hangi kontrolün çalışmadığı kamuya açıklanmadı. Bu adım bilinmeden kesin bir neden yazılamaz.</p></div></div>
+      <div class="step"><span class="n">3</span><div><h5>Yönetişim sorunu <span class="vtag">Editoryal değerlendirme</span></h5><p>Müşteri verisinin pazarlama, avantaj programı ve analitik gibi destek hizmetleri için dış sağlayıcılarda kopyaları bulunuyor. Bu kopyalar çoğu zaman kurumun ana veri envanterinde ve tedarikçi risk değerlendirmesinde ikinci planda kalır.</p></div></div>
+      <div class="step"><span class="n">4</span><div><h5>Kurumsal sonuç <span class="vtag ok">Doğrulandı</span></h5><p>Kamuoyu açıklaması, müşteri bilgilendirmesi ve marka adının sızıntı ilanında yer alması. Hizmet kesintisi bildirilmedi.</p></div></div>
+      <div class="step"><span class="n">5</span><div><h5>Çıkarılacak ders <span class="vtag">Editoryal değerlendirme</span></h5><p>Bir ihlal kamuoyuna sağlayıcının değil, markanın adıyla ulaşır. Tedarikçi envanteri yalnızca kritik BT sağlayıcılarını değil, müşteri verisi tutan her destek hizmetini içermeli.</p></div></div>
+    </div>
+    <figcaption>Kaynaklar: Cybersecurity Dive ve BleepingComputer, şirket açıklamalarına dayanan haberler (19-20 Kasım 2026). Etiketler doğrulanmış olgu ile editoryal değerlendirmeyi ayırır.</figcaption>
+  </figure>
+  <p>Türkiye bağlantısı: Siber Dayanıklılık taslağının 43. maddesi, SOME yükümlüsü kurumlardan tedarikçi sözleşmelerine olay ve zafiyet bildirimi ile alt yüklenici yükümlülüklerini yazmalarını, sözleşme bittiğinde erişimleri kapatıp verinin iadesini ya da imhasını sağlamalarını istiyor.</p>
+  <a class="source-tag" href="https://www.cybersecuritydive.com/news/jpmorgan-visa-customer-data-leaked-third-party-hacks/875333/" target="_blank" rel="noopener">Kaynak: Cybersecurity Dive</a>
+  <a class="source-tag" href="https://www.bleepingcomputer.com/news/security/vendor-data-breach-exposes-chase-visa-mastercard-customer-info/" target="_blank" rel="noopener">Kaynak: BleepingComputer</a>
+</section>
+
+<!-- 07 AUDIT -->
+<section id="audit" class="article" aria-labelledby="h-audit">
+  <div class="section-rule">07 · Internal Audit Watch</div>
+  <span class="status">ABD</span><span class="status">Onay/ret süreci</span>
+  <h2 id="h-audit">Halka Arz Sonrası Beş Yıl İç Denetimsiz mi? SEC Teklifi Yakın İncelemeye Aldı</h2>
+  <div class="hr"></div>
+  <p>New York Borsası (NYSE) 31 Temmuz 2026'da, yeni listelenen şirketlere iç denetim fonksiyonu kurmak için tanınan geçiş süresini bir yıldan beş yıla çıkarmayı önerdi. SEC 13 Kasım'da teklifi onaylayıp onaylamamaya karar vermek üzere resmi inceleme süreci başlattı. IIA, teklif için gönderilen yorum mektuplarının yüzde 98'inin karşı görüş bildirdiğini açıkladı.</p>
+  <p>NYSE, yeni halka açılan şirketlerin aynı dönemde muhasebe sistemlerini, iç kontrollerini ve uyum altyapısını kurmakla meşgul olduğunu ve diğer düzenlemelerin yeterli güvence sağladığını savunuyor. Karşı görüştekilere göre ise bir şirketin halka açık olduğu ilk yıllar, bağımsız güvencenin en çok gerektiği dönem.</p>
+  <div class="view">
+    <span class="view-label">◆ The Governance Görüşü</span>
+    <p>Bu tartışmanın Türkiye için dersi takvimle ilgili değil. Halka arz hazırlığındaki şirketlerde iç denetim çoğu zaman listelemeden sonra kurulacak bir fonksiyon gibi planlanıyor. Oysa risk en hızlı, büyüme ve sermaye yapısının değiştiği bu dönemde birikiyor. Denetim komiteleri, iç denetimin halka arz projesinin parçası mı yoksa sonrasına bırakılan bir iş mi olduğunu sormalı.</p>
+  </div>
+  <a class="source-tag" href="https://www.sec.gov/files/rules/sro/nyse/2026/34-106900.pdf" target="_blank" rel="noopener">Kaynak: SEC, Release 34-106900</a>
+  <a class="source-tag" href="https://www.theiia.org/en/content/communications/press-releases/2026/november/the-iia-responds-to-sec-decision-to-institute-proceedings-on-nyse-internal-audit-proposal/" target="_blank" rel="noopener">Kaynak: IIA, 16 Kasım 2026</a>
+</section>
+
+<!-- 08 AI -->
+<section id="ai" class="article" aria-labelledby="h-ai">
+  <div class="section-rule">08 · AI Governance Watch</div>
+  <h2 id="h-ai">2 Aralık Eşiği ve Finans Sektöründe AI Ajanlarının Yaygınlaşması</h2>
+  <div class="hr"></div>
+  <p><strong>AB AI Act.</strong> Regulation (EU) 2026/1744 ile yapılan değişiklikler uyarınca 2 Aralık 2026'da iki yeni yasak uygulanmaya başlıyor: rıza dışı mahrem içerik ve çocuk istismarı içeriği üreten AI sistemleri (Md. 5(1)(ba) ve (bb)). Aynı tarihte, 2 Ağustos 2026 öncesinde piyasaya sürülmüş üretken AI sistemleri için Md. 50(2) kapsamındaki makine okunur içerik işaretleme yükümlülüğünün geçiş süresi sona eriyor. İşaretleme yükümlülüğü aracı piyasaya sunan sağlayıcıya ait. Aracı kullanan kurumun (deployer) yükümlülükleri ayrı: deepfake içerikler ve kamuoyunu bilgilendirme amaçlı yapay zekâ üretimi metinler için açıklama yükümlülüğü (Md. 50(4)) 2 Ağustos 2026'dan beri uygulanıyor. AB pazarına içerik sunan Türk şirketleri için iki soru var: sağlayıcı olduğumuz araçlarda işaretlemeyi devreye aldık mı, kullandığımız üçüncü taraf araçların sağlayıcısı bunu yaptı mı?</p>
+
+  <figure aria-labelledby="fig-ai">
+    <div class="fig-title" id="fig-ai">İngiltere finans sektöründe AI kullanımı</div>
+    <div class="data-grid">
+      <div class="data-card"><div class="data-num">%86</div><p class="data-desc">AI kullanan firma oranı (2024 anketinde %75; örneklemler birebir karşılaştırılabilir değil)</p></div>
+      <div class="data-card"><div class="data-num">%80</div><p class="data-desc">AI ajanı devreye almış firma oranı</p></div>
+      <div class="data-card"><div class="data-num">%94</div><p class="data-desc">AI ajanı kullanan ya da 12 ay içinde devreye almayı planlayan firma oranı (%80 + %14)</p></div>
+    </div>
+    <figcaption>Kaynak: Bank of England ve FCA, Artificial intelligence in UK financial services 2026, 26 Ekim 2026; Finansal İstikrar Raporu, 26 Kasım 2026. Örneklem: 196 yanıt (101 büyük, 95 küçük firma), bunlardan 105'i tam anketi doldurdu; oranlar tam anket yanıtları üzerinden hesaplanmıştır. Sonuçlar ankete katılan firmaları yansıtır, sektörün tamamını temsil etmez.</figcaption>
+  </figure>
+  <p>Aynı rapor, giderek daha özerk hale gelen AI ajanlarının geliştirici ve kullanıcı hedefleriyle uyumsuz davranma riskinin kontrolünde yaşanan zorluklara dikkat çekiyor ve finansal sistemin ortak teknoloji ve sağlayıcılara artan bağımlılığını bir istikrar riski olarak ele alıyor.</p>
+  <div class="view">
+    <span class="view-label">◆ The Governance Görüşü</span>
+    <p>Ajanlar istisna olmaktan çıkıp norm haline geldiğinde, ayrıcalıklı hesap sorusu insan kullanıcılarla sınırlı kalmaz. Siber Dayanıklılık taslağının kalıcı ayrıcalık yasağı, bir AI ajanına verilen servis hesabı için de aynı ciddiyetle okunmalı.</p>
+  </div>
+  <a class="source-tag" href="https://eur-lex.europa.eu/eli/reg/2026/1744/oj" target="_blank" rel="noopener">Kaynak: EUR-Lex, Regulation (EU) 2026/1744</a>
+  <a class="source-tag" href="https://www.bankofengland.co.uk/financial-stability-report/2026/november-2026" target="_blank" rel="noopener">Kaynak: BoE FSR, Kasım 2026</a>
+</section>
+
+<!-- 09 CHECKLIST -->
+<section id="checklist" aria-labelledby="h-check">
+  <div class="section-rule">09 · Yönetici Hazırlık Listesi</div>
+  <div class="check">
+    <div class="check-head"><h3 id="h-check">Siber güvenlik düzenlemelerine hazırlık</h3><span class="counter" id="cnt" aria-live="polite">0/7</span></div>
+    <div class="progress" aria-hidden="true"><div id="bar"></div></div>
+    <label><input type="checkbox" class="ck"><span>Kurumun olası düzenleyici sınıflandırmasını değerlendirin.<small>Taslak md. 5, md. 28/2</small></span></label>
+    <label><input type="checkbox" class="ck"><span>Mevcut BGYS ve kontrol ortamını taslak gerekliliklerle karşılaştırın.<small>Taslak md. 29-43</small></span></label>
+    <label><input type="checkbox" class="ck"><span>Siber olay bildirim ve eskalasyon süreçlerini gözden geçirin.<small>Taslak md. 27, md. 33 · KVKK 72 saat</small></span></label>
+    <label><input type="checkbox" class="ck"><span>Sızma testi, log yönetimi ve kayıt saklama süreçlerini değerlendirin.<small>Taslak md. 34, md. 42</small></span></label>
+    <label><input type="checkbox" class="ck"><span>Kritik tedarikçilerin siber risklerini ve sözleşmelerini inceleyin.<small>Taslak md. 43</small></span></label>
+    <label><input type="checkbox" class="ck"><span>İş sürekliliği ve felaket kurtarma testlerinin yeterliliğini değerlendirin.<small>Taslak md. 35, md. 51</small></span></label>
+    <label><input type="checkbox" class="ck"><span>2027 bütçesinde olası ilave uyum maliyetlerini öngörün.<small>Taslak md. 51 (kritik altyapıda ayrı bütçe)</small></span></label>
+    <p class="note">Hazırlık amaçlı editoryal önerilerdir; kesinleşmiş yasal yükümlülük listesi değildir. İşaretlemeleriniz yalnızca bu tarayıcı penceresinde tutulur.</p>
+  </div>
+</section>
+
+<!-- 10 CALENDAR -->
+<section id="calendar" aria-labelledby="h-cal">
+  <div class="section-rule">10 · Düzenleyici Takvim</div>
+  <h2 id="h-cal" class="sr-only">Düzenleyici Takvim</h2>
+  <ol class="timeline">
+    <li><div class="tl-date">2 Aralık 2026 · Kesin</div><div class="tl-what">AB AI Act: yeni yasaklar ve Md. 50(2) geçiş süresinin sonu</div><div class="tl-desc">Regulation (EU) 2026/1744.</div></li>
+    <li class="tbd"><div class="tl-date">3 Aralık 2026 · İkincil kaynak, resmi teyit bekliyor</div><div class="tl-what">Siber Dayanıklılık ve Denetim taslakları için görüş son günü</div><div class="tl-desc">Mesai bitimi; her taslak için ayrı form. Tarih Başkanlık duyurusundan teyit edilmelidir.</div></li>
+    <li class="tbd"><div class="tl-date">Tarih belirsiz</div><div class="tl-what">Omnibus IV: Konsey kabulü ve AB Resmî Gazetesi'nde yayım</div><div class="tl-desc">Avrupa Parlamentosu 24 Kasım'da kabul etti. Yürürlük, yayımdan sonra belirlenecek.</div></li>
+    <li><div class="tl-date">26 Şubat 2027 · Kesin</div><div class="tl-what">İngiltere CP17/26 ve GC26/9 istişaresinin kapanışı</div><div class="tl-desc">PRA, Bank of England ve FCA.</div></li>
+    <li class="tbd"><div class="tl-date">Nihai yayımdan 6 ay sonra · Taslak</div><div class="tl-what">Siber Dayanıklılık: SOME yükümlülerine ilişkin beşinci bölüm</div><div class="tl-desc">Taslak md. 75. Nihai metinle değişebilir.</div></li>
+    <li class="tbd"><div class="tl-date">Nihai yayımdan 1 yıl sonra · Taslak</div><div class="tl-what">Siber Dayanıklılık: kritik altyapıya ilişkin altıncı bölüm</div><div class="tl-desc">Taslak md. 75. Nihai metinle değişebilir.</div></li>
+    <li><div class="tl-date">2 Aralık 2027 · Kesin</div><div class="tl-what">AB AI Act: Ek III yüksek riskli sistem yükümlülükleri</div><div class="tl-desc">Regulation (EU) 2026/1744 ile ertelenen tarih.</div></li>
+  </ol>
+  <p class="note">İçi dolu nokta: tarihi resmi kaynakla doğrulanmış. Boş nokta: tarihi belirsiz, taslağa bağlı ya da resmi kaynaktan teyit edilmemiş.</p>
+</section>
+
+<!-- BOARDROOM -->
+<div class="closing-q">
+  <span class="cq-label">The Boardroom Question</span>
+  <h3>Kurumunuzun tabi olabileceği siber güvenlik yükümlülükleri değişirse, mevcut bütçeniz, kontrol ortamınız ve operasyonel kapasiteniz bu değişimi karşılayabilecek mi?</h3>
+  <p>Taslak, sınıflandırma kararıyla yükümlülük arasına bir aylık bir süre koyuyor. Bütçe döngüsü yıllık, yürürlük takvimi altı ay ile bir yıl arasında. Bu üç takvim arasındaki fark, hazırlığın neden bugün başlaması gerektiğini gösteriyor.</p>
+</div>
+
+<!-- CTA -->
+<div class="cta-block">
+  <h3>Bu analizi her pazartesi gelen kutunuzda alın</h3>
+  <ul>
+    <li>Türkiye ve dünyadan düzenleyici gelişmeler, hukuki statüsüyle birlikte</li>
+    <li>Yönetim kurulunun o hafta sorması gereken tek soru</li>
+    <li>Ekibinizle doğrudan kullanabileceğiniz kontrol listeleri</li>
+  </ul>
+  <a class="cta-btn" href="https://thegovernance.beehiiv.com/?utm_source=site&amp;utm_medium=sayi&amp;utm_campaign=sayi17">Ücretsiz Abone Olun</a>
+  <p class="cta-sub">Bağımsız, Türkçe, haftalık. Risk, uyum, iç denetim ve teknoloji yöneticileri için.</p>
+</div>
+
+<!-- SOURCES -->
+<section aria-labelledby="h-src">
+  <div class="section-rule">Kaynakça</div>
+  <h2 id="h-src" class="sr-only">Kaynakça</h2>
+  <ol class="refs">
+    <li>Siber Güvenlik Başkanlığı, Siber Dayanıklılık Yönetmeliği Taslağı, 18 Kasım 2026. <a href="https://cdn.siberguvenlik.gov.tr/public/news/siber-dayaniklilik-yonetmeligi.pdf">cdn.siberguvenlik.gov.tr</a> · Duyuru: <a href="https://siberguvenlik.gov.tr/haberler/detay/dayaniklilik-yonetmeligi">siberguvenlik.gov.tr</a></li>
+    <li>Siber Güvenlik Başkanlığı, Denetim Yönetmeliği Taslağı, 18 Kasım 2026. <a href="https://cdn.siberguvenlik.gov.tr/public/news/denetim_yonetmeligi_taslagi.pdf">cdn.siberguvenlik.gov.tr</a> · Duyuru: <a href="https://siberguvenlik.gov.tr/haberler/detay/denetim-yonetmeligi">siberguvenlik.gov.tr</a></li>
+    <li>Görüş son tarihi ve form bağlantıları için ikincil kaynaklar: <a href="https://bkbegitim.com/index.php/2026/11/23/kalite-gundemi-siber-guvenlik-yonetmelik-taslaklari/">BKB Eğitim, 23 Kasım 2026</a>; <a href="https://www.erdem-erdem.av.tr/bilgi-bankasi/siber-dayaniklilik-yonetmeligi-ve-denetim-yonetmeligi-taslaklari-yayimlandi">Erdem &amp; Erdem, 20 Kasım 2026</a></li>
+    <li>KVKK, Veri İhlali Bildirimleri listesi, 25 Kasım 2026 tarihli 11 duyuru. <a href="https://www.kvkk.gov.tr/veri-ihlali-bildirimi">kvkk.gov.tr</a>. Duyuruların tekil bağlantıları KVKK sitesinden eklenecektir. Haber aktarımları: <a href="https://www.memurlar.net/haber/1185259/kvkk-11-kurulus-icin-veri-ihlali-bildirimi-yayimladi.html">Memurlar.net</a>; <a href="https://haberton.com/kvkkdan-pes-pese-aciklamalar-11-kurulus-hakkinda-veri-ihlali-bildirimi-yayimlandi/">Haberton</a>; <a href="https://www.kocaelitv.com.tr/kvkk-pes-pese-duyurdu-yuz-binlerce-kisinin-bilgileri-tehlikede">Kocaeli TV</a></li>
+    <li>KVKK, Kişisel Veri İhlali Bildirim Usul ve Esaslarına İlişkin Kurul Kararı 2019/10. <a href="https://www.kvkk.gov.tr/Icerik/5362/Veri-Ihlali-Bildirimi">kvkk.gov.tr</a></li>
+    <li>PRA, Bank of England ve FCA, CP17/26 · GC26/9 Cyber risk and resilience management, 19 Kasım 2026. <a href="https://www.bankofengland.co.uk/prudential-regulation/publication/2026/november/cyber-risk-and-resilience-management-consultation-paper">bankofengland.co.uk</a> · <a href="https://www.fca.org.uk/publications/guidance-consultations/gc26-9-cyber-risk-resilience-management">fca.org.uk</a></li>
+    <li>FCA, UK financial watchdogs clarify cyber expectations as attacks rise, 19 Kasım 2026. <a href="https://www.fca.org.uk/news/press-releases/uk-financial-watchdogs-clarify-cyber-expectations-attacks-rise">fca.org.uk</a></li>
+    <li>Kurtarma testlerine ilişkin istişare aktarımı: <a href="https://www.cityam.com/?p=2479879">City AM</a></li>
+    <li>Bank of England ve FCA, Artificial intelligence in UK financial services 2026, 26 Ekim 2026. <a href="https://www.bankofengland.co.uk/report/2026/artificial-intelligence-in-uk-financial-services-2026">bankofengland.co.uk</a></li>
+    <li>Bank of England, Financial Stability Report, 26 Kasım 2026. <a href="https://www.bankofengland.co.uk/financial-stability-report/2026/november-2026">bankofengland.co.uk</a></li>
+    <li>Regulation (EU) 2026/1744 (Digital Omnibus on AI), OJ L, 24 Temmuz 2026. <a href="https://eur-lex.europa.eu/eli/reg/2026/1744/oj">eur-lex.europa.eu</a></li>
+    <li>Omnibus IV: Avrupa Parlamentosu genel kurul oylamaları, 24 Kasım 2026, <a href="https://www.europarl.europa.eu/plenary/en/votes.html">europarl.europa.eu</a>; Konsey uzlaşı metni ST 10978/26, <a href="https://data.consilium.europa.eu/doc/document/ST-10978-2026-INIT/en/pdf">consilium.europa.eu</a>; Yasama Gözlemevi 2025/0130(COD), <a href="https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025%2F0130%28COD%29">oeil.europarl.europa.eu</a></li>
+    <li>JPMorgan Chase, Visa ve Mastercard açıklamaları: <a href="https://www.cybersecuritydive.com/news/jpmorgan-visa-customer-data-leaked-third-party-hacks/875333/">Cybersecurity Dive</a>; <a href="https://www.bleepingcomputer.com/news/security/vendor-data-breach-exposes-chase-visa-mastercard-customer-info/">BleepingComputer</a></li>
+    <li>SEC, Release No. 34-106900, SR-NYSE-2026-37, 13 Kasım 2026. <a href="https://www.sec.gov/files/rules/sro/nyse/2026/34-106900.pdf">sec.gov</a></li>
+    <li>The IIA, The IIA Responds to SEC Decision to Institute Proceedings on NYSE Internal Audit Proposal, 16 Kasım 2026. <a href="https://www.theiia.org/en/content/communications/press-releases/2026/november/the-iia-responds-to-sec-decision-to-institute-proceedings-on-nyse-internal-audit-proposal/">theiia.org</a></li>
+  </ol>
+</section>
+
+<footer class="closer">
+  <p><strong>Editoryal not.</strong> The Governance bağımsız bir yayındır. Bu sayıdaki taslak düzenlemeler bağlayıcı değildir ve nihai metinler farklılaşabilir. İçerik hukuki tavsiye niteliği taşımaz. Araştırma ve derleme süreçlerinde yapay zekâ araçlarından yararlanılmıştır. Her bilginin kaynağı ilgili bölümde ve kaynakçada belirtilmiştir. Ayrıntılar için <a href="https://www.thegovernance.com.tr/editoryal-ilkeler.html">editoryal ilkelerimize</a> bakabilirsiniz.</p>
+  <p style="margin-top:10px">Ecem Aksut · Kurucu Editör · The Governance · <a href="https://www.linkedin.com/company/thegovernance/">LinkedIn</a> · © 2026 The Governance</p>
+</footer>
+</main>
+
+<script>
+(function(){
+  var boxes=document.querySelectorAll('.ck'),cnt=document.getElementById('cnt'),bar=document.getElementById('bar');
+  function upd(){var n=0;boxes.forEach(function(b){if(b.checked)n++;});cnt.textContent=n+'/'+boxes.length;bar.style.width=(n/boxes.length*100)+'%';}
+  boxes.forEach(function(b){b.addEventListener('change',upd);});
+})();
+</script>
+</body>
+</html>
